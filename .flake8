@@ -1,0 +1,7 @@
+[flake8]
+exclude = .git,.github,__pycache__,old,build,dist,.venv,.pytest_cache,.nox,.coverage,.karma
+max-line-length = 88
+max-complexity = 10
+extend-ignore = E501,S311
+application-import-names = karma,tests
+per-file-ignores = tests/*:S101

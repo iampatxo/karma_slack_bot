@@ -1,0 +1,18 @@
+# Slack bot app
+KARMABOT_SLACK_BOT_TOKEN=your_slack_bot_tokem
+KARMABOT_SLACK_APP_TOKEN=your_slack_app_token
+
+# Workspace
+KARMABOT_SLACK_USER=bot_slack_user
+KARMABOT_GENERAL_CHANNEL=bot_slack_channel
+KARMABOT_LOG_CHANNEL=bot_log_chabbel
+KARMABOT_ADMINS= bot_user_admng
+
+# Backend
+KARMABOT_DATABASE_URL= your_database_url
+
+# Testing
+KARMABOT_TEST_MODE=false
+
+# Slack Name
+SLACK_TEAM_NAME = "your_slack_team_name"

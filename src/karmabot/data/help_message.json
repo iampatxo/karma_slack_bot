@@ -1,0 +1,234 @@
+[
+	{
+		"type": "section",
+		"text": {
+			"type": "mrkdwn",
+			"text": "Hello, User! *This is the KarmaBot Help Guide* | Here you have the ways to use the Bot.\n\n"
+		}
+	},
+	{
+		"type": "rich_text",
+		"elements": [
+			{
+				"type": "rich_text_section",
+				"elements": [
+					{
+						"type": "text",
+						"text": "Give Karma",
+						"style": {
+							"bold": true
+						}
+					},
+					{
+						"type": "text",
+						"text": ": "
+					},
+					{
+						"type": "emoji",
+						"name": "karma"
+					},
+					{
+						"type": "text",
+						"text": "\nDo you want to give normal karma? You can use this methods.\n"
+					}
+				]
+			},
+			{
+				"type": "rich_text_list",
+				"style": "bullet",
+				"indent": 0,
+				"border": 0,
+				"elements": [
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "mention",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": ": "
+							},
+							{
+								"type": "text",
+								"text": "@",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": "Karma give_karma + @User "
+							}
+						]
+					},
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "message karma",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": ": Click on more actions in the message you want to give karma to. In "
+							},
+							{
+								"type": "text",
+								"text": "Search Message Shortcuts",
+								"style": {
+									"italic": true
+								}
+							},
+							{
+								"type": "text",
+								"text": " search for "
+							},
+							{
+								"type": "text",
+								"text": "Give Karma",
+								"style": {
+									"bold": true
+								}
+							}
+						]
+					},
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "reaction: ",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": "Give a Karma reaction to give Karma!"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "divider"
+	},
+	{
+		"type": "rich_text",
+		"elements": [
+			{
+				"type": "rich_text_section",
+				"elements": [
+					{
+						"type": "text",
+						"text": "Commands ",
+						"style": {
+							"bold": true
+						}
+					},
+					{
+						"type": "emoji",
+						"name": "+1",
+						"unicode": "1f44d-1f3fb",
+						"style": {
+							"bold": true
+						}
+					},
+					{
+						"type": "text",
+						"text": " ",
+						"style": {
+							"bold": true
+						}
+					},
+					{
+						"type": "text",
+						"text": "\nFor the commands you should use /karma + command.\nHere is a list of the commands\n"
+					}
+				]
+			},
+			{
+				"type": "rich_text_list",
+				"style": "bullet",
+				"indent": 0,
+				"border": 0,
+				"elements": [
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "me",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": ": Return your karma score"
+							}
+						]
+					},
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "my_team",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": ": Return your team ranking"
+							}
+						]
+					},
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "my_channel",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": ": Return your channel ranking only taking into account the karma given in that channel"
+							}
+						]
+					},
+					{
+						"type": "rich_text_section",
+						"elements": [
+							{
+								"type": "text",
+								"text": "my_managed: ",
+								"style": {
+									"bold": true
+								}
+							},
+							{
+								"type": "text",
+								"text": "Return your managed team ranking"
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+]

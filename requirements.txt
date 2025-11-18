@@ -1,0 +1,10 @@
+SQLAlchemy >= 2.0.1
+feedparser >= 6.0.10
+freezegun >= 1.2.2
+humanize >= 4.5.0
+importlib-metadata >= 3.7.3
+psycopg2-binary >= 2.9.5
+python-dotenv >= 0.21.1
+requests >= 2.31.0
+slack-bolt >= 1.6.1
+slack-sdk >= 3.7.0
